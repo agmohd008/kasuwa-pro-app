@@ -1,0 +1,10 @@
+{
+  "name": "Kasuwa Pro",
+  "short_name": "Kasuwa Pro",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f4",
+  "theme_color": "#123c35",
+  "description": "Offline motor spare parts and lubricants business manager",
+  "icons": []
+}
