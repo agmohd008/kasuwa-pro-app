@@ -1,4 +1,4 @@
-KASUWA PRO — ANDROID-FIRST PWA STARTER
+ML KANO — ANDROID-FIRST PWA STARTER
 ======================================
 
 Included
@@ -30,7 +30,7 @@ DEPLOYMENT
 1. Upload index.html, app.js, manifest.webmanifest and sw.js to an HTTPS static host (GitHub Pages, Netlify, or another static host).
 2. Open the hosted URL in Chrome on Android.
 3. In Dropbox Developer Console > Settings > OAuth 2, add that exact hosted URL to Redirect URIs.
-4. Open Kasuwa Pro > Backup & settings, paste the Dropbox App Key, tap Connect Dropbox, and approve access.
+4. Open ML Kano > Backup & settings, paste the Dropbox App Key, tap Connect Dropbox, and approve access.
 5. In Chrome menu, choose Install app / Add to Home screen.
 
 DATA SAFETY
